@@ -43,7 +43,6 @@ This analysis uses historical Boston housing data. The findings should not be in
 
 Additional notebooks, visualizations, and presentation materials will be added to this repository.
 
----
+**Academic Project | Portland State University**
 
-**Academic Project | Portland State University**  
 Business Analytics & Data Analytics and Technology
