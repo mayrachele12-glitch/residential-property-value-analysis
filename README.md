@@ -16,6 +16,7 @@ Evaluate which housing and neighborhood characteristics are associated with medi
 - Pandas
 - Matplotlib
 - Seaborn
+- Jupyter Notebook
 - Exploratory Data Analysis (EDA)
 - Correlation Analysis
 - Multiple Linear Regression
@@ -35,13 +36,21 @@ Evaluate which housing and neighborhood characteristics are associated with medi
 - The model achieved an R² of 0.584 on testing data.
 - The results highlight the importance of evaluating housing and neighborhood characteristics together.
 
+## Model Evaluation
+
+The model's testing R² of 0.584 indicates that it explained approximately 58.4% of the variation in median home values within the test dataset.
+
+These results demonstrate how regression modeling can help identify relationships between property characteristics and housing values.
+
 ## Important Limitations
 
 This analysis uses historical Boston housing data. The findings should not be interpreted as current Portland housing market estimates or as proof of causal relationships.
 
-## Project Materials
+The model is intended for academic analysis and should not be used as a standalone tool for real estate investment or development decisions.
 
-Additional notebooks, visualizations, and presentation materials will be added to this repository.
+## Project Notebook
+
+[View the Residential Property Value Analysis Notebook](residential_property_value_analysis.ipynb)
 
 **Academic Project | Portland State University**
 
